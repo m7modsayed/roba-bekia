@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "روبا بيكيا",
+    "slug": "roba-bekia",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "android": {
+      "package": "com.robabekia.app"
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "نحتاج الوصول للصور لاختيار صورة المنتج.",
+          "cameraPermission": "نحتاج الكاميرا لتصوير المنتج."
+        }
+      ]
+    ]
+  }
+}
